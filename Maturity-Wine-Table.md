@@ -29,5 +29,5 @@ Vin Blanc
 |Bourgogne, Saône-et-Loire| 	1 an |	2-3 ans 	|4 ans 	|+5 ans|
 |Bourgogne, Côte-d'Or 	|3 ans| 	4-6 ans |	7-10 ans 	|+ 10 ans|
 |Jura 	|4 ans 	|5-8 ans |	8-20 ans |	+ 20 ans|
-|Alsace 	|1 an |	2-3 ans| 	|4-5 ans 	|+ 5 ans|
+|Alsace 	|1 an |	2-3 ans| 	4-5 ans 	|+ 5 ans|
 |Champagne 	|1 an| 	2 ans |	3 ans 	|+ 3 ans|
