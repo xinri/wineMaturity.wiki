@@ -1,4 +1,3 @@
 Welcome to the wineMaturity wiki!
 
-
-Maven and IDEA
+Rapide draft d'un programme qui verifie la maturité d'un vin selectionné.
